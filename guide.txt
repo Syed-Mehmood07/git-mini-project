@@ -1,1 +1,2 @@
 Read project.txt before making changes.
+Create a branch for every change.
