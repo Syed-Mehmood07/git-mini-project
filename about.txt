@@ -1,0 +1,2 @@
+This project shows a GitHub workflow
+It uses pull requests and CI
